@@ -20,14 +20,24 @@ A virtual corporate infrastructure lab focused on identity management, network s
 
 ## 🛠️ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Infrastructure & Identity | Active Directory, Windows Server, Microsoft 365, Exchange, GPO |
-| Networking | Cisco, Meraki, TCP/IP, VLANs, ACLs, DNS, DHCP, VPN |
-| Security | Fortinet, CrowdStrike, Wireshark, Zero Trust |
-| Operating Systems | Windows, Linux |
-| Scripting & Databases | PowerShell, SQL |
-| Virtualization & Containers | VirtualBox, Docker |
+### Professional Experience
+
+- Active Directory, Microsoft 365, Exchange and Windows.
+- Corporate IT support and infrastructure.
+- Cisco, Meraki, FortiClient VPN.
+
+### Hands-on Practice & Technical Knowledge
+
+- Windows Server, DNS, DHCP and GPO.
+- TCP/IP, VLANs, ACLs and network troubleshooting.
+- PowerShell, Linux, VirtualBox.
+- Network security and Zero Trust fundamentals.
+
+### Currently Developing
+
+- Python and Docker.
+- SIEM and log analysis.
+- Incident response and security operations.
 
 ## 🎓 Education & Training
 
