@@ -18,6 +18,15 @@ A virtual corporate infrastructure lab focused on identity management, network s
 - Domain integration and centralized authentication.
 - Technical troubleshooting and practical validation.
 
+### [Hack The Box — Starting Point](https://github.com/carlosricoo/hack-the-box-starting-point)
+
+A collection of seven hands-on cybersecurity labs covering offensive security fundamentals, vulnerability exploitation, and defensive security analysis.
+
+- Reconnaissance and service enumeration.
+- Network and web vulnerability exploitation in authorized environments.
+- Authentication bypass and credential exposure analysis.
+- Security impact assessment and defensive recommendations.
+
 ## 🛠️ Technical Skills
 
 ### Professional Experience
